@@ -18,3 +18,12 @@ npm start
 ## 本地配置
 
 `config.local.json` 存放模型 Key，只保留在本地，不提交到 git。
+
+## 部署说明
+
+项目依赖 `/api/chat`、`/api/proactive` 等 Node 后端接口，不能直接部署成纯 GitHub Pages 静态站点。仓库根目录提供了 `render.yaml`，可以用 Render 从 GitHub 部署。
+
+Render 部署时需要设置：
+
+- `DEEPSEEK_API_KEY`
+- `MODEL_PROVIDER=deepseek`

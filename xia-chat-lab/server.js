@@ -21,7 +21,7 @@ function readLocalConfig() {
 
 const PORT = Number(process.env.PORT || 8787);
 const HOST = process.env.HOST || "0.0.0.0";
-const DATA_DIR = process.env.ZHOU_DATA_DIR || "F:\\Zhou";
+const DATA_DIR = process.env.ZHOU_DATA_DIR || path.resolve(__dirname, "..");
 
 function pickEnv(name, fallback = "") {
   const value = process.env[name];
