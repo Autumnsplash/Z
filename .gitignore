@@ -1,0 +1,13 @@
+node_modules/
+npm-debug.log*
+
+# Local model credentials
+config.local.json
+**/config.local.json
+
+# Local runtime files
+.env
+*.log
+
+# Local backups
+*.bak.md

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>哥哥</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-scene="interaction">
+    <main class="app-shell">
+      <section class="chat-pane">
+        <header class="topbar">
+          <div class="contact-title">
+            <img class="contact-avatar" src="./avatar.png" alt="" />
+            <div>
+              <div class="title">哥哥</div>
+              <div id="status" class="status">加载中</div>
+            </div>
+          </div>
+          <div class="toolbar">
+            <a class="nav-link" href="./index.html">微信</a>
+            <a class="nav-link active" href="./interaction.html">互动</a>
+            <button id="reloadBtn" type="button">重载</button>
+            <button id="clearBtn" type="button">清空</button>
+          </div>
+        </header>
+
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <form id="chatForm" class="composer">
+          <textarea id="messageInput" rows="2" placeholder="括号里写行动，括号外是你说的话。比如：（走到厨房门口）我刚醒，你在做什么？"></textarea>
+          <button id="sendBtn" type="submit">发送</button>
+        </form>
+      </section>
+
+      <aside class="debug-pane">
+        <header class="debug-header">
+          <div class="debug-title">检索</div>
+          <label class="toggle">
+            <input id="debugToggle" type="checkbox" checked />
+            <span>显示</span>
+          </label>
+        </header>
+        <div id="debugContent" class="debug-content"></div>
+      </aside>
+    </main>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

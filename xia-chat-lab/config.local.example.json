@@ -1,0 +1,16 @@
+{
+  "provider": "deepseek",
+  "deepseek": {
+    "apiKey": "YOUR_DEEPSEEK_API_KEY",
+    "baseUrl": "https://api.deepseek.com",
+    "model": "deepseek-v4-flash"
+  },
+  "openai": {
+    "apiKey": "YOUR_OPENAI_API_KEY",
+    "model": "gpt-4.1-mini"
+  },
+  "ollama": {
+    "baseUrl": "http://127.0.0.1:11434",
+    "model": ""
+  }
+}
